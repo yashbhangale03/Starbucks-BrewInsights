@@ -1,0 +1,16 @@
+{
+  "name": "Starbucks Forest Green & Latte",
+  "dataColors": [
+    "#006747",
+    "#6F4E37",
+    "#D9B77E",
+    "#2F7D5B",
+    "#A66A3F",
+    "#E8D4B0",
+    "#244F3D",
+    "#B8A07A"
+  ],
+  "background": "#F7F1E7",
+  "foreground": "#173D30",
+  "tableAccent": "#006747"
+}
