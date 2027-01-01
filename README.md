@@ -128,9 +128,19 @@ I enjoy exploring data, solving analytical problems, and continuously learning t
 
 ### 🤝 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-linkedin-username/)
-- 💻 [GitHub](https://github.com/your-github-username)
-- 📸 [Instagram](https://www.instagram.com/your-instagram-username/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/your-linkedin-username/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/your-github-username" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/your-instagram-username/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
 
 ---
 <p align="center">
