@@ -133,11 +133,11 @@ I enjoy exploring data, solving analytical problems, and continuously learning t
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="https://github.com/your-github-username" target="_blank">
+  <a href="https://github.com/yashbhangale03/" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
-  <a href="https://www.instagram.com/your-instagram-username/" target="_blank">
+  <a href="https://www.instagram.com/bhangale_y/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
