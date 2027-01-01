@@ -2,10 +2,7 @@
 
 ### An Interactive Business Intelligence Dashboard | Sales • Revenue • Customer Intelligence • Customer Experience
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/DAX-Analytics-795548?style=for-the-badge](https://img.shields.io/badge/DAX-Analytics-795548?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Power%20Query-Data%20Transformation-217346?style=for-the-badge](https://img.shields.io/badge/Power%20Query-Data%20Transformation-217346?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Project-Portfolio-006241?style=for-the-badge](https://img.shields.io/badge/Project-Portfolio-006241?style=for-the-badge)" /> \</p>
-
----
-
+ 
 ## 📌 Project Overview
 
 **Starbucks BrewInsights** is an interactive Power BI dashboard designed to analyze Starbucks' business performance through sales, revenue, customer behaviour, and customer experience analytics.
@@ -133,7 +130,11 @@ I am a Data Analytics professional interested in Business Intelligence, data vis
 
 I enjoy exploring data, solving analytical problems, and continuously learning technologies that help drive better business decisions.
 
-\<p align="center">   \<a href="YOUR_LINKEDIN_PROFILE_URL">LinkedIn\</a> •   \<a href="YOUR_GITHUB_PROFILE_URL">GitHub\</a> •   \<a href="YOUR_INSTAGRAM_PROFILE_URL">Instagram\</a> \</p>
+### 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/your-linkedin-username/)
+- 💻 [GitHub](https://github.com/your-github-username)
+- 📸 [Instagram](https://www.instagram.com/your-instagram-username/)
 
 ---
 
