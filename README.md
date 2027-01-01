@@ -102,10 +102,6 @@ Starbucks-BrewInsights/
 │   ├── Customer_Intelligence.png
 │   └── Customer_Experience.png
 │
-├── Documentation/
-│   ├── Business_Questions.md
-│   └── DAX_Measures.md
-│
 ├── README.md
 └── LICENSE
 ```
@@ -137,11 +133,10 @@ I enjoy exploring data, solving analytical problems, and continuously learning t
 - 📸 [Instagram](https://www.instagram.com/your-instagram-username/)
 
 ---
+<p align="center">
+  <b>⭐ If you find this project interesting, feel free to explore the repository and share your feedback!</b>
+</p>
 
-\<p align="center">
-&#x20; \<b>⭐ If you find this project interesting, feel free to explore the repository!\</b>
-\</p>
-
-\<p align="center">
-&#x20; © 2027 Starbucks BrewInsights | Power BI Portfolio Project
-\</p>
+<p align="center">
+  © 2027 Starbucks BrewInsights | Built with Power BI
+</p>
